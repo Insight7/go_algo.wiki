@@ -50,9 +50,13 @@ The XOR will also fail when `a=b`
 
 
 ## Complexity
+
 Worst case : **O(n<sup>2</sup>)**
+
 Best case  : **O(n)**
+
 Space      : **O(1)**
+
 In-place   : **Yes**
 
 ### Links
